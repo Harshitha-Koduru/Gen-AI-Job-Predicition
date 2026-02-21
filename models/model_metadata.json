@@ -1,0 +1,49 @@
+{
+  "feature_cols": [
+    "role_category_enc",
+    "experience_level_enc",
+    "company_size_enc",
+    "work_models_enc",
+    "is_us"
+  ],
+  "categorical_features": [
+    "role_category",
+    "experience_level",
+    "company_size",
+    "work_models"
+  ],
+  "numeric_features": [
+    "is_us"
+  ],
+  "label_maps": {
+    "role_category": [
+      "Data Analyst / BI",
+      "Data Engineer",
+      "Data Scientist",
+      "GenAI / LLM",
+      "ML Engineer",
+      "MLOps / ModelOps",
+      "Other AI/ML",
+      "Research Scientist"
+    ],
+    "experience_level": [
+      "Entry-level",
+      "Executive-level",
+      "Mid-level",
+      "Senior-level"
+    ],
+    "company_size": [
+      "Large",
+      "Medium",
+      "Small"
+    ],
+    "work_models": [
+      "Hybrid",
+      "On-site",
+      "Onsite",
+      "Remote"
+    ]
+  },
+  "test_r2": 0.346304258047029,
+  "test_mae": 38694.111762256754
+}
